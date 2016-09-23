@@ -2,10 +2,10 @@
 
 Connect to jupyter.sns.gov using your favorite browser (https://jupyter.sns.gov). 
 
-* First time you connect, you need to bring to your account the right notebooks
+* First time you connect, you need to copy the right notebooks to your account
 
 start a terminal session
-<<image here>>
+![Terminal button](https://github.com/JeanBilheux/IPTS_screenshots/blob/master/terminal_button.png)
 
 then launch the following script
 ```
