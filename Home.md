@@ -19,3 +19,5 @@ The right notebooks will be automatically copied to your notebook folder
 ```
 <xcams>notebooks/IPTS_16259
 ```
+
+![IPTS_16259](https://github.com/JeanBilheux/IPTS_screenshots/blob/master/notebook_ipts_16259.png)
