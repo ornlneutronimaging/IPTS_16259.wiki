@@ -1,1 +1,0 @@
-![footer NIT](https://github.com/JeanBilheux/IPTS_screenshots/blob/master/neutron_imaging_team_footer.png)
