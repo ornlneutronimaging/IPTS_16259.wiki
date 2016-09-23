@@ -2,12 +2,19 @@
 
 Connect to jupyter.sns.gov using your favorite browser (https://jupyter.sns.gov). 
 
-* First time you connect, run the following script that will automatically copy the right notebooks to your account
-```
-> to_be_defined
-```
+* First time you connect, you need to bring to your account the right notebooks
 
+start a terminal session
+<<image here>>
+
+then launch the following script
+```
+> /SNS/users/j35/notebooks/setup_ipts_16259
+```
+You can then close the terminal tab of your browser.
+
+The right notebooks will be automatically copied to your notebook folder
 * Go to the right folder in order to view the notebooks
 ```
-notebooks/IPTS_16259
+<xcams>notebooks/IPTS_16259
 ```
