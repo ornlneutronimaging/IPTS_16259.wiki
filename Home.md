@@ -1,16 +1,17 @@
 #Use Jupyter notebook to perform analysis
 
 Connect to jupyter.sns.gov using your favorite browser (https://jupyter.sns.gov). 
+![jupyter sign in](https://github.com/JeanBilheux/IPTS_screenshots/blob/master/jupyter_sign_in.png)
 
-* First time you connect, you need to copy the right notebooks to your account
+* First time you connect, you need to copy the right notebooks to your account. To do so, first you need to start a terminal session
 
-start a terminal session
 ![Terminal button](https://github.com/JeanBilheux/IPTS_screenshots/blob/master/terminal_button.png)
 
 then launch the following script
 ```
 > /SNS/users/j35/notebooks/setup_ipts_16259
 ```
+
 You can then close the terminal tab of your browser.
 
 The right notebooks will be automatically copied to your notebook folder
