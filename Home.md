@@ -2,6 +2,7 @@
 
 Connect to jupyter.sns.gov using your favorite browser (https://jupyter.sns.gov). 
 ![jupyter sign in](https://github.com/JeanBilheux/IPTS_screenshots/blob/master/jupyter_sign_in.png)
+
 You will end up at your Home Folder.
 
 If you already worked on your notebooks for this proposal, go directly to step **2.**
@@ -22,7 +23,7 @@ The right notebooks and files will be automatically copied to your notebook fold
 
  **2.** Go to the right folder in order to view the notebooks
 ```
-<xcams>notebooks/IPTS_16259
+<xcams> ~/notebooks/IPTS_16259
 ```
 
 ![IPTS_16259](https://github.com/JeanBilheux/IPTS_screenshots/blob/master/notebook_ipts_16259.png)
