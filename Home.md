@@ -1,4 +1,9 @@
-#Use Jupyter notebook to perform analysis
+#Use of Jupyter notebook to perform analysis
+
+There are two ways to connect to the analysis computer. Depending on your location (inside our outside the ORNL firewall) one of them may not work. Make sure in this case you try the other method.
+
+** Method 1 - using Jupyter Hub **
+** Method 2 - using ThinLinc **
 
 Connect to jupyter.sns.gov using your favorite browser (https://jupyter.sns.gov). 
 ![jupyter sign in](https://github.com/JeanBilheux/IPTS_screenshots/blob/master/jupyter_sign_in.png)
@@ -25,5 +30,6 @@ The right notebooks and files will be automatically copied to your notebook fold
 ```
 <xcams> ~/notebooks/IPTS_16259
 ```
-
 ![IPTS_16259](https://github.com/JeanBilheux/IPTS_screenshots/blob/master/IPTS_16259/notebook_ipts_16259.png)
+
+
