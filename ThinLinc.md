@@ -1,3 +1,3 @@
-** Method 2 - using ThinLinc **
+##Method 2 - using ThinLinc##
 
 
