@@ -7,5 +7,6 @@
 ![csv_file_produced](https://github.com/JeanBilheux/IPTS_screenshots/blob/master/IPTS_16259/output_ascii_time_stamp.png)
 
 * Selection of region for profile plot vs image_index
-
-* follow edge of water flow vs image_index (time)
+* normalized images by dividing each of them by the first image
+* plot total counts integrated over width of ROI vs file index
+* fit curve to figure out position of edge of water intake
