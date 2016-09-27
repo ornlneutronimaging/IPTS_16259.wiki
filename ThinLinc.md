@@ -27,6 +27,10 @@ If you already worked on your notebook for this proposal, go directly to step **
 
 ![Notebook entry point](https://github.com/JeanBilheux/IPTS_screenshots/blob/master/ThinLinc/notebook_top.png)
 
- **5.** Then select the right python environment
+ **5.** Then check the current python environment in the top right part of the window. If this one displayed anything else than **imaging**, you need to perform the next step. Otherwise, you are done!
+
+![current kernel](https://github.com/JeanBilheux/IPTS_screenshots/blob/master/ThinLinc/current_kernel_displayed.png)
+
+ **6.** Select the right python environment
 
 ![imaging kernel](https://github.com/JeanBilheux/IPTS_screenshots/blob/master/ThinLinc/kernel_choice.png)
