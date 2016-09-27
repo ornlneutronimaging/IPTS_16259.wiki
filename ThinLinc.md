@@ -20,9 +20,13 @@ If you already worked on your notebook for this proposal, go directly to step **
 > cd ~/notebooks/IPTS_16259
 ```
 
- **4.** start the jupyter notebook
+ **4.** Start the jupyter notebook
 ```
 > /HFIR/CG1DImaging/shared/start-jupyter
 ```
 
 ![Notebook entry point](https://github.com/JeanBilheux/IPTS_screenshots/blob/master/ThinLinc/notebook_top.png)
+
+ **5.** Then select the right python environment
+
+![imaging kernel](https://github.com/JeanBilheux/IPTS_screenshots/blob/master/ThinLinc/kernel_choice.png)
